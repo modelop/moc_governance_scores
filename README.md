@@ -8,12 +8,42 @@ This script automates the retrieval of governance compliance scores for all Use 
 
 ### **<img src="https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/info/default/48px.svg" width="24" height="24" /> Prerequisites**
 
-Before running the script, you must set up your Python environment.
+Before running the script, you must configure your environment to access the private ModelOp SDK.
 
-1.  **Install ModelOp SDK (Private Package):**
-    The `modelop-sdk` is not hosted on the public PyPI repository.
-    * **Action Required:** You must install this package using the private repository credentials or the `.whl` file provided to your organization.
-    * If you do not have the **PyPI Configuration Instructions** or the SDK package, please contact your **ModelOp Customer Success Representative** for assistance.
+#### **1. Configure Pip for Private SDK Access**
+
+The `modelop-sdk` is hosted on ModelOp's private PyPi server. You must configure your local `pip` to access it before installation.
+
+**Step 1: Upgrade Pip**
+Run this command in your terminal:
+
+```
+python3 -m pip install --upgrade pip
+```
+
+**Step 2: Create Configuration File**
+
+* **Mac/Linux:**
+Run these commands to create the `~/.pip/pip.conf` file:
+
+
+    ```bash
+    mkdir -p ~/.pip
+    echo "[global]
+    extra-index-url = [https://modelop:opendatagroup@pypi.modelop.center/modelop/staging](https://modelop:opendatagroup@pypi.modelop.center/modelop/staging)
+                    [https://modelop:opendatagroup@pypi.modelop.center/modelop/stable](https://modelop:opendatagroup@pypi.modelop.center/modelop/stable)" > ~/.pip/pip.conf
+
+    ```
+
+
+* **Windows:**
+Create a file named `pip.ini` in your user's AppData folder (e.g., `C:\Users\YourName\AppData\Roaming\pip\pip.ini`) with the following content:
+    ```ini
+    [global]
+    extra-index-url = [https://modelop:opendatagroup@pypi.modelop.center/modelop/staging](https://modelop:opendatagroup@pypi.modelop.center/modelop/staging)
+                    [https://modelop:opendatagroup@pypi.modelop.center/modelop/stable](https://modelop:opendatagroup@pypi.modelop.center/modelop/stable)
+
+    ```
 
 2.  **Install Public Dependencies:**
     Once the SDK is configured, install the remaining libraries:
