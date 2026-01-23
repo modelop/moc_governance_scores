@@ -8,44 +8,38 @@ This script automates the retrieval of governance compliance scores for all Use 
 
 ### **<img src="https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/info/default/48px.svg" width="24" height="24" /> Prerequisites**
 
-Before running the script, ensure you have Python installed along with the required libraries.
+Before running the script, you must set up your Python environment.
 
-1.  **Install Dependencies:**
+1.  **Install ModelOp SDK (Private Package):**
+    The `modelop-sdk` is not hosted on the public PyPI repository.
+    * **Action Required:** You must install this package using the private repository credentials or the `.whl` file provided to your organization.
+    * If you do not have the **PyPI Configuration Instructions** or the SDK package, please contact your **ModelOp Customer Success Representative** for assistance.
+
+2.  **Install Public Dependencies:**
+    Once the SDK is configured, install the remaining libraries:
     ```bash
     pip install pandas requests modelop-sdk
     ```
-
-    > **Note:** If `pip` cannot find `modelop-sdk`, you may need to configure your pip settings to point to the ModelOp Private PyPi server. Please contact your ModelOp Customer Success representative for these configuration steps.
 
 ---
 
 ### **<img src="https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/settings/default/48px.svg" width="24" height="24" /> Setup & Usage**
 
 1.  **Open the Script:**
-    Open `use_case_governance_scores.py` in any text editor (Notepad, VS Code, etc.).
+    Open `moc_governance_scores.py` in any text editor (Notepad, VS Code, etc.).
 
-2.  **Configure Credentials:**
-    Edit the top section of the file with your specific environment details:
+2.  **Configuration:**
+    Update the `MOC_INSTANCE_URL` variable with your specific ModelOp Center environment URL (e.g., `https://your-company.modelop.center`).
 
-    ```python
-    # ==========================================
-    # 1. CONFIGURATION (Edit this section)
-    # ==========================================
-    MOC_INSTANCE_URL = "[https://your-environment.modelop.center](https://your-environment.modelop.center)"
-    USERNAME = "your.email@company.com"
-    PASSWORD = "your-password"
-    ```
+    **Authentication:**
+    * **Obtain Token:** Obtain a valid **Access Token** for your environment using your organization's standard method (e.g., SSO, LDAP, or your internal API gateway). You may already be familiar with this process - for assistance, reach out to your organization's ModelOp Center System Admin for assistance.
+    * **Update Script:** Modify the `authenticate()` function to accept your token directly. The script requires a valid session to proceed.
 
-3.  **Authentication Method (Important):**
-    The script defaults to using the standard `/gocli/token` endpoint with a username and password.
-    
-    * **If your organization uses custom authentication** (e.g., SSO, SAML, or specific headers), you may need to edit the `authenticate()` function in the script to use the correct method for obtaining your Access Token.
-
-4.  **Run the Script:**
+3.  **Run the Script:**
     Open your terminal or command prompt and run:
 
     ```bash
-    python use_case_governance_scores.py
+    python moc_governance_scores.py
     ```
 
 ---
