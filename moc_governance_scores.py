@@ -8,21 +8,14 @@ import modelop_sdk.restclient.moc_client as moc_client
 
 # --- USER CONFIGURATION (Edit these values) ---
 MOC_INSTANCE_URL = "https://your-instance.modelop.center"  # Your Environment URL
-USERNAME = "your.email@modelop.com"
-PASSWORD = "your-password"
+ACCESS_TOKEN = "YOUR_ACCESS_TOKEN" # Your Environment Access Token
 
 # --- Authenticate ---
 print(f"🔐 Authenticating with {MOC_INSTANCE_URL}...")
 
-token_url = f"{MOC_INSTANCE_URL}/gocli/token"
-payload = {'username': USERNAME, 'password': PASSWORD}
-headers = {'Content-Type': 'application/x-www-form-urlencoded'}
-
 try:
     # Get the raw access token
-    response = requests.post(token_url, data=payload, headers=headers)
-    response.raise_for_status()
-    access_token = response.text.strip()
+    access_token = ACCESS_TOKEN
     
     # Handle JSON response if applicable (some endpoints return raw string, others JSON)
     if "{" in access_token:
