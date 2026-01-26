@@ -29,10 +29,10 @@ Run these commands to create the `~/.pip/pip.conf` file:
 
     ```bash
     mkdir -p ~/.pip
-    echo "[global]
-    extra-index-url = [https://modelop:opendatagroup@pypi.modelop.center/modelop/staging](https://modelop:opendatagroup@pypi.modelop.center/modelop/staging)
-                    [https://modelop:opendatagroup@pypi.modelop.center/modelop/stable](https://modelop:opendatagroup@pypi.modelop.center/modelop/stable)" > ~/.pip/pip.conf
-
+    cat << 'EOF' > ~/.pip/pip.conf
+    [global]
+    extra-index-url = https://modelop:opendatagroup@pypi.modelop.center/modelop/staging https://modelop:opendatagroup@pypi.modelop.center/modelop/stable
+    EOF
     ```
 
 
