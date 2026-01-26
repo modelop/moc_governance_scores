@@ -7,9 +7,9 @@ import json
 import modelop_sdk.restclient.moc_client as moc_client
 
 # --- USER CONFIGURATION (Edit these values) ---
-MOC_INSTANCE_URL = "https://partner-demo.modelop.center"  # Your Environment URL
-USERNAME = "sam.neubauer@modelop.com"
-PASSWORD = "ZRgYskd~J32Srg5d"
+MOC_INSTANCE_URL = "https://your-instance.modelop.center"  # Your Environment URL
+USERNAME = "YOUR_USERNAME_HERE"  # Replace with your username
+PASSWORD = "YOUR_PASSWORD_HERE"  # Replace with your password
 
 # --- Authenticate ---
 print(f"🔐 Authenticating with {MOC_INSTANCE_URL}...")
