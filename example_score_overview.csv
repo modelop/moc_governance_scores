@@ -1,0 +1,23 @@
+UUID,Name,Passed Controls (numerator),Total Controls (denominator),Total Governance Score
+a15932d4-a15f-4ea3-a22d-ed6e990b6241,AI Wealth Management Assistant,7,8,87.5%
+95188eeb-9b75-45e3-87a1-2590cfb04c85,AI Wealth Management Assistant Chatbot,7,8,87.5%
+1e88e8ed-92a7-43db-8dc8-f96918b6f037,azure_moc_connector test1,6,8,75.0%
+e225024a-e3a9-4f6d-b0b8-e8770863d710,Azure_MOC_Connector_1208,7,8,87.5%
+63fef370-e0c4-488a-a75b-0ac854f4d13a,AI Wealth Management Assistant,6,8,75.0%
+ee66554b-231d-454f-a1fc-b4ad1019ddbb,AI Wealth Management Assistant,7,8,87.5%
+20385b24-26d6-4d8c-8928-8b9e7c889fbf,** LLM Chatbot for Common Model Governance Questions,7,8,87.5%
+77ee7caa-c4ea-4325-b443-668be4a96cba,AI Wealth Management Assistant Chatbot,7,8,87.5%
+5bac857d-8b50-4596-80a1-16fa6fbbff8b,Credit Card Pre-Approval Pipeline,8,8,100.0%
+8b3ba14a-29cf-4577-908a-ff17f960bea2,Enterprise Chatbot,6,8,75.0%
+4dad2615-3145-438b-b754-2f04d9a00d10,AI wealth management assistant chatbot ,7,8,87.5%
+005115ce-65fa-4bf9-ad44-b789aa50c140,Use Case Test,7,8,87.5%
+9644c3de-156f-4b5d-8801-66a8b9d06ac3,Devon,8,8,100.0%
+895a223d-c76c-46a0-a183-82d45ad68222,Regulatory compliance portal chat interface,8,8,100.0%
+34006b68-1a3b-4127-a2cc-5e2b51bd909b,Partner Test,6,8,75.0%
+9ec9070c-251f-4ac3-b773-d5fb601619b8,AI Model for Sepsis Detection,7,8,87.5%
+d0c5aa6e-f533-4186-94c8-a59729d87e96,AI wealth management assitant chatbot,6,8,75.0%
+877cf54a-0ce9-4130-9543-3a1407f0a489,LLM Chatbot for Common Model Governance Questions,6,8,75.0%
+27591c08-5ac3-403a-b23e-239f56798e31,Wealth Management AI Assistant For Clients,6,8,75.0%
+9d4e5c75-801a-48a4-af24-86cdc4dc5a9d,Ai Wealth Management Chatbot,6,8,75.0%
+c621947d-ff6e-47f4-b237-d45e542e1218,Decision Support for Clinical Analysis Chatbot - Sepsis Detection,7,8,87.5%
+18bd00b1-153e-4130-89c8-be7ec4c7fde1,** Probability of Default Detector,7,8,87.5%
